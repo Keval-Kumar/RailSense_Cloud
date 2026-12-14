@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #080A18;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html.light body {
+    background-color: #F1F5F9;
+    color: #0F172A;
+  }
+}
+
+html.dark input[type="date"] {
+  color-scheme: dark;
+}
+
+html.light input[type="date"] {
+  color-scheme: light;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.glass-card {
+  background: rgba(25, 30, 53, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(40, 215, 255, 0.18);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+html.light .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(14, 116, 144, 0.22);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+  color: #0F172A;
+}
+
+html.light .glass-card h1,
+html.light .glass-card h2,
+html.light .glass-card h3,
+html.light .glass-card .text-white {
+  color: #0F172A !important;
+}
+
+html.light .glass-card .text-slate-300,
+html.light .glass-card .text-slate-400 {
+  color: #475569 !important;
+}
+
+html.light .bg-\[\#11152A\] {
+  background-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+.glass-card-pink {
+  background: rgba(25, 30, 53, 0.72);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 61, 121, 0.28);
+  box-shadow: 0 8px 32px rgba(255, 61, 121, 0.08);
+}
+
+html.light .glass-card-pink {
+  background: rgba(255, 241, 242, 0.88);
+  border: 1px solid rgba(225, 29, 72, 0.25);
+  color: #0F172A;
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(40, 215, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(40, 215, 255, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+html.light .cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(14, 116, 144, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 116, 144, 0.08) 1px, transparent 1px);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(40, 215, 255, 0.25);
+}
+
+.glow-pink {
+  box-shadow: 0 0 20px rgba(255, 61, 121, 0.25);
+}
